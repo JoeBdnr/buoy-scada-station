@@ -1,4 +1,4 @@
-![Dashboard](Screenshot 2026-12-30 233857.png)
+![Dashboard](dashboard.png)
 
 # Buoy Monitoring Station (SCADA Prototype)
 
