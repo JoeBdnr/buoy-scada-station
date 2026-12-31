@@ -46,7 +46,7 @@ flowchart LR
 | Moisture sensor output | GPIO34 |
 | AHT21 SDA | GPIO21 |
 | AHT21 SCL | GPIO22 |
-| Transistor base (through 1 kΩ) | GPIO26 |
+| Transistor base (through 10 kΩ) | GPIO26 |
 
 The transistor's collector connects to the relay's IN pin and its emitter to ground. The 10 kΩ resistor pulls GPIO26 to ground. The relay is powered from VIN (5 V), and the sensors from 3V3.
 
